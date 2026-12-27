@@ -111,6 +111,16 @@ Running the suite without `OPEN_SCIENCE_CONTROLS_DIR` executes all `300` clean s
 
 ---
 
+## SCIENCE-BENCH v2.1 (Model Audit Benchmark) & Known Limitations (v2.1 -> v2.2)
+
+- **Standings & Audit Notes:** [science_bench_v2_1/README.md](science_bench_v2_1/README.md) and [science_bench_v2_1/science_bench_v2_1_leaderboard_with_opus_lineage.json](science_bench_v2_1/science_bench_v2_1_leaderboard_with_opus_lineage.json) (`28` total models: `26` ranked with `>= 35/40` cases, `2` unranked partial: `Qwen 3.5 397B` `21/40` and `DeepSeek V4 Pro` `20/40`).
+- **Known Limitations (v2.1 -> v2.2):**
+  1. **100% ceiling saturation:** Five frontier models (`Claude Opus 5.6`, `GPT-6.2 Sol`, `GPT-6.3 Astra`, `Gemini 4 Carbon`, `Gemini 4 Neon`) tie at `100.00%` (shared rank `1=`), compressing top-10 spread to `3.99 pts`.
+  2. **Header lexical cue (`'unadjusted'`):** The token `'unadjusted'` appears in `10/10` clinical statistics-prose BUG headers vs `0` retained CLEAN headers.
+  3. **Asymmetric exclusions & substring localization:** The 8-case v2.1 exclusion rule was applied only to CLEAN controls (retaining 8 BUG cases with similar distractors), and substring localization can be gamed (`Always BUG + copy excerpt` = `70.42%`). All three defects are scheduled for `v2.2` remediation.
+
+---
+
 ## License
 
 Dual-licensed: documentation, protocols, and aggregate data outputs are licensed under **CC-BY-4.0**, and source code and test suites are licensed under the **MIT License**. See [LICENSE](LICENSE).
