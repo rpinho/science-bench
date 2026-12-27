@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 
-**Repository:** `[GITHUB_URL_PENDING]` (intended home: `https://github.com/rpinho/nature-sourcedata-v2`)  
+**Repository:** <https://github.com/rpinho/science-bench>  
 **Zenodo Record:** `https://doi.org/10.5281/zenodo.25309614`  
 **Author:** Ricardo Pinho (`0009-0006-2744-2599`)
 
