@@ -1,3 +1,5 @@
+![rpinho/science-bench: Blind Frontier AI Scientific Reasoning Benchmark](assets/social_preview.png)
+
 # *Nature* Portfolio Source Data Discrepancy Census (`v2` Single-KPI Study)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309614.svg)](https://doi.org/10.5281/zenodo.25309614)
